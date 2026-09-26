@@ -21,9 +21,9 @@ export default function Drawer({
   user,
 }) {
   const [users, setUsers] = useState([]);
-  const [leadOptions, setLeadOptions] = useState([]); // Used for Deal -> Lead (Qualified)
-  const [allLeads, setAllLeads] = useState([]);       // New: Used for general dropdowns
-  const [allLeadsRaw, setAllLeadsRaw] = useState([]); // 🔥 KEEP RAW DATA FOR EMAIL/LOOKUP
+  const [leadOptions, setLeadOptions] = useState([]); 
+  const [allLeads, setAllLeads] = useState([]);      
+  const [allLeadsRaw, setAllLeadsRaw] = useState([]); 
   const [companyOptions, setCompanyOptions] = useState([]);
   const [dealOptions, setDealOptions] = useState([]);
 

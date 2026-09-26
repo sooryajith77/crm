@@ -49,7 +49,7 @@ const fetchData = async () => {
           : item.owner_id,
       };
 
-      console.log("🚀 CREATE PAYLOAD:", payload);
+      console.log(" CREATE PAYLOAD:", payload);
 
       const res = await fetch(API, {
         method: "POST",
