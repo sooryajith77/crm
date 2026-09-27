@@ -10,7 +10,7 @@ The application provides authentication, role-based access, lead management, com
 
 ### Frontend
 
-- React.js
+- Next.js
 - HTML5
 - CSS3
 - JavaScript
