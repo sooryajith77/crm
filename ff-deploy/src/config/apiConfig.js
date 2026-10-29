@@ -4,4 +4,4 @@
 
 
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL || "https://crm-1-54zj.onrender.com/api";
+  process.env.NEXT_PUBLIC_API_URL || "https://crm-pel5.onrender.com/api";
