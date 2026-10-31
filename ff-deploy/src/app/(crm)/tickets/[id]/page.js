@@ -351,7 +351,7 @@ useEffect(() => {
       const res = await fetch(`${API_BASE_URL}/leads/${entityState.id}/convert`, {
   method: "POST",
   credentials: "include",
-});
+}); 
 
       const data = await res.json();
 
